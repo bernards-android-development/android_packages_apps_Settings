@@ -24,7 +24,7 @@
     settings:keywords="@string/keywords_gesture_navigation_settings">
 
     <!-- Show IME Space -->
-    <com.android.settings.preferences.SecureSettingSwitchPreference
+    <com.android.settings.custom.preference.SecureSettingSwitchPreference
         android:key="sysui_show_nav_bar_ime"
         android:title="@string/show_ime_space_title"
         android:summary="@string/show_ime_space_summary"
